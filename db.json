@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "titre": "Apprendre React",
+      "description": "Comprendre les composants et les props",
+      "statut": "À faire"
+    },
+    {
+      "id": 3,
+      "titre": "Tester le CRUD",
+      "description": "Vérifier l'ajout, la modification et la suppression",
+      "statut": "Terminé"
+    }
+  ]
+}
