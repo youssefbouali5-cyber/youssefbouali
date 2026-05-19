@@ -1,6 +1,6 @@
 # Mini-Projet 1 : Application de Gestion de Tâches CRUD avec React.js
 
-Réalisé par : **Mlle. Taha Janan Hala**
+Réalisé par : **M.BOUALI YOUSSEF**
 
 ## Description
 
